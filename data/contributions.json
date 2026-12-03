@@ -1,6 +1,6 @@
 {
   "username": "atoldiev",
-  "fetchedAt": "2026-12-01T20:58:37.637Z",
+  "fetchedAt": "2026-12-03T02:10:14.990Z",
   "days": [
     {
       "date": "2025-11-30",
@@ -1834,13 +1834,23 @@
     },
     {
       "date": "2026-12-01",
+      "count": 2,
+      "level": 1
+    },
+    {
+      "date": "2026-12-02",
+      "count": 3,
+      "level": 2
+    },
+    {
+      "date": "2026-12-03",
       "count": 0,
       "level": 0
     }
   ],
-  "total": 366,
-  "currentStreak": 22,
-  "longestStreak": 22,
+  "total": 371,
+  "currentStreak": 24,
+  "longestStreak": 24,
   "bestDay": {
     "date": "2026-10-22",
     "count": 18,
