@@ -9,14 +9,14 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/card-dark.svg">
-  <img src="./assets/card-light.svg" width="860" alt="About Ahmed: full-stack developer, 5 years of experience, TypeScript, Next.js, NestJS, PostgreSQL">
+  <img src="./assets/card-light.svg" width="860" alt="About Ahmed: full-stack developer, 6 years of experience, TypeScript, Next.js, NestJS, PostgreSQL">
 </picture>
 
 </div>
 
 ## 👨‍💻 About
 
-Full-stack developer with **5 years** of experience building web products for businesses, end to end:
+Full-stack developer with **6 years** of experience building web products for businesses, end to end:
 from a Figma mockup to a deployed app with a back office.
 
 - 🧩 **Front end:** fast, responsive interfaces on React and Next.js with TypeScript; state with Redux Toolkit, MobX, Zustand and React Query; UI with Tailwind CSS, MUI and Ant Design
