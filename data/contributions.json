@@ -1,42 +1,7 @@
 {
   "username": "atoldiev",
-  "fetchedAt": "2026-12-26T09:53:41.935Z",
+  "fetchedAt": "2026-12-27T10:13:44.084Z",
   "days": [
-    {
-      "date": "2025-12-21",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-22",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-23",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-24",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-25",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-26",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-27",
-      "count": 0,
-      "level": 0
-    },
     {
       "date": "2025-12-28",
       "count": 0,
@@ -1854,13 +1819,18 @@
     },
     {
       "date": "2026-12-26",
+      "count": 1,
+      "level": 1
+    },
+    {
+      "date": "2026-12-27",
       "count": 0,
       "level": 0
     }
   ],
-  "total": 521,
-  "currentStreak": 47,
-  "longestStreak": 47,
+  "total": 522,
+  "currentStreak": 48,
+  "longestStreak": 48,
   "bestDay": {
     "date": "2026-10-22",
     "count": 18,
